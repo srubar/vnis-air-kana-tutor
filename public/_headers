@@ -1,0 +1,11 @@
+# Cloudflare Pages headers.
+# Model and WASM file names do not change between versions, so they are cached for a day, not forever;
+# the service worker keeps them offline anyway. Hashed build assets are immutable.
+/models/*
+  Cache-Control: public, max-age=86400
+/mediapipe/*
+  Cache-Control: public, max-age=86400
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/*
+  Permissions-Policy: camera=(self)

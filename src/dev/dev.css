@@ -1,0 +1,158 @@
+body.dev {
+  overflow: auto;
+}
+
+body.dev #app {
+  height: auto;
+  min-height: 100dvh;
+  display: block;
+  padding: 12px 16px;
+}
+
+.dev-header h1 {
+  margin: 4px 0;
+  font-size: 20px;
+}
+
+.dev-header a {
+  color: var(--info);
+}
+
+.sheet {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+}
+
+.sheet-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px;
+  background: var(--panel);
+  cursor: pointer;
+}
+
+.sheet-char {
+  font-size: 22px;
+}
+
+.sheet-panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.sheet-panel {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.sheet-frame {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 0.6;
+}
+
+.sheet-stroke {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.raw .sheet-stroke {
+  stroke: var(--muted);
+}
+
+.sheet-vertex {
+  fill: var(--info);
+}
+
+.sheet-start {
+  fill: var(--accent);
+}
+
+.sheet-label {
+  fill: var(--accent);
+  font-size: 7px;
+}
+
+.sheet-corner-req {
+  fill: none;
+  stroke: var(--bad);
+  stroke-width: 1.2;
+}
+
+.sheet-corner-opt {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 0.8;
+}
+
+.sheet-notes {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.sheet-anim path {
+  fill: none;
+  stroke-linecap: round;
+}
+
+table.dev-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+table.dev-table th,
+table.dev-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 4px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.changed {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.replay-panel {
+  width: 120px;
+  height: 120px;
+}
+
+.replay-panel .drawn {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.replay-panel .ref {
+  fill: none;
+  stroke: var(--info);
+  stroke-width: 2;
+  opacity: 0.4;
+}
+
+.rate-stage {
+  width: min(70vw, 420px);
+  height: min(70vw, 420px);
+}
+
+.rate-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.rate-grid label {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 4px 8px;
+}
